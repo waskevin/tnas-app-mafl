@@ -1,0 +1,10 @@
+services:
+  mafl:
+    image: hywax/mafl:v0
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai
+    ports:
+      - "10042:3000"
+    volumes:
+      - ./mafl:/app/data
