@@ -4,7 +4,7 @@ TOS 应用仓库说明：Mafl 的容器化部署与应用中心打包准备。
 
 ## 应用简介
 
-Mafl 是一个可在自有 NAS 上运行的容器应用。
+Mafl 是一个自托管个人服务仪表板，用于集中展示 NAS 上的服务链接和图标。
 
 - 上游项目：https://mafl.hywax.space/
 - Docker 镜像：hywax/mafl:v0
@@ -25,7 +25,7 @@ Mafl 是一个可在自有 NAS 上运行的容器应用。
 docker run -d --name mafl --restart unless-stopped -e TZ=Asia/Shanghai hywax/mafl:v0
 ```
 
-如应用提供 Web UI，请根据上游文档和镜像暴露端口配置 TOS 应用端口映射；不要直接复用系统保留端口。数据目录应映射到 NAS 应用数据目录，以便升级和备份。
+官方 Docker 部署监听容器端口 3000，并将配置和本地图标挂载到 `/app/data`；本 TOS 包映射宿主端口 10042，并持久化该目录。
 
 ## 配置与数据
 
