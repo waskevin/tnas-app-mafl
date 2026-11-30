@@ -45,7 +45,6 @@ docker run -d --name mafl --restart unless-stopped -e TZ=Asia/Shanghai hywax/maf
 - 上游：https://mafl.hywax.space/
 - 镜像：https://hub.docker.com/r/hywax/mafl
 
-
 ## 仓库文件
 
 - README.md：项目说明与双架构部署说明。
